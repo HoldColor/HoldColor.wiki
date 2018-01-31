@@ -1,6 +1,6 @@
 # HoldColor
-* 整体逻辑
-* 游戏模式
+* [整体逻辑](https://github.com/HoldColor/HoldColor/wiki/Holistic-logic)
+* [游戏模式](https://github.com/HoldColor/HoldColor/wiki/GameMode)
     * 战略模式
     * 乱斗模式
 * 游戏元素<br>
