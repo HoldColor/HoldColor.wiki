@@ -5,9 +5,10 @@
     * 乱斗模式
 * [游戏元素](https://github.com/HoldColor/HoldColor/wiki/GameElements)
     * 摄像机(Main Camera)
-    * 玩家(Player)
+    * 指挥(Commander)
     * 设施(Facilities)
     * 资源(Resources)
+    * 领地(Territory)
     * 战争迷雾(Fog of War)
     * UID&IxD
 * [游戏行为](https://github.com/HoldColor/HoldColor/wiki/GameAction)
