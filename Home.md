@@ -16,6 +16,7 @@
     * 攻击
     * 占领
     * 建造
+* [游戏各类元素编码规定（暂定）](https://github.com/HoldColor/HoldColor/wiki/Document)
 * 技术栈
     * C# http://www.runoob.com/csharp/csharp-tutorial.html
     * unity https://docs.unity3d.com/Manual/index.html
