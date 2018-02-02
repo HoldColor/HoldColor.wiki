@@ -7,11 +7,11 @@
 [Documentation & API](https://github.com/HoldColor/HoldColor/wiki/Documentation)
 ### Config
 * [`Config`](https://github.com/HoldColor/HoldColor/wiki/Config)
-  * Camera
-    * [CameraMove](https://github.com/HoldColor/HoldColor/wiki/CameraMove)
-  * Player
-    * [`PlayerController`](https://github.com/HoldColor/HoldColor/wiki/PlayerController)
-    * [`PlayerMoveController`](https://github.com/HoldColor/HoldColor/wiki/PlayerMoveController)
-    * [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
-    * [`PlayerInteractController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractController)
-    * [`PlayerInfoController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInfoController)
+### Camera
+* [CameraMove](https://github.com/HoldColor/HoldColor/wiki/CameraMove)
+### Player
+* [`PlayerController`](https://github.com/HoldColor/HoldColor/wiki/PlayerController)
+* [`PlayerMoveController`](https://github.com/HoldColor/HoldColor/wiki/PlayerMoveController)
+* [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
+* [`PlayerInteractController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractController)
+* [`PlayerInfoController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInfoController)
