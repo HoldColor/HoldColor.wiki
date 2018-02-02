@@ -5,7 +5,7 @@
 * [游戏行为](https://github.com/HoldColor/HoldColor/wiki/GameAction)
 # 项目文档
 [Documentation & API](https://github.com/HoldColor/HoldColor/wiki/Documentation)
-  * Config
+  ### Config
     * [`Config`](https://github.com/HoldColor/HoldColor/wiki/Config)
   * Camera
     * [CameraMove](https://github.com/HoldColor/HoldColor/wiki/CameraMove)
