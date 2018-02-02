@@ -1,5 +1,6 @@
 # PlayerController
 该类为 **指挥** 游戏元素的各类属性集合，将暴露Player的多种属性。
+应挂挂载到`PlayerController`上
 ## Properties
 * GameBody    
   * **指挥** 的本体渲染对象
