@@ -1,4 +1,5 @@
 # 游戏模式(Game Mode)
+[test](https://github.com/HoldColor/HoldColor/wiki/GameMode#2)
 ps: 加粗关键字可以在 [游戏元素](https://github.com/HoldColor/HoldColor/wiki/GameElements) 查阅。
 ## 战略模式
 ### 游戏目标
