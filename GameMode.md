@@ -1,11 +1,11 @@
 # 游戏模式(Game Mode)
-[test](https://github.com/HoldColor/HoldColor/wiki/GameMode#1)
+[test](https://github.com/HoldColor/HoldColor/wiki/GameMode)
 ps: 加粗关键字可以在 [游戏元素](https://github.com/HoldColor/HoldColor/wiki/GameElements) 查阅。
 ## 战略模式
 ### 游戏目标
 * 通过夺取或者建造 **设施** 来拓展领地。
 * 攻击敌方领地或者争夺 **资源** 建立优势。
-### 游戏结算
+### <a href="#1">游戏结算</a>
 * 按百分比计算所有玩家的 **领地** 面积与所储备 **资源** 综合分数。
 ### 游戏具体玩法
 * 玩家可以操控游戏元素 **指挥**, 控制其移动，占领或者攻击。
