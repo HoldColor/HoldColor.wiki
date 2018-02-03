@@ -1,4 +1,4 @@
-# PlayerInteractAreaController
+# PlayerInteractController
 该类为 **指挥** 的 **互动范围** 控制类，应挂载到Player/InteractArea
 ## Properties
 * `linerenderer`
