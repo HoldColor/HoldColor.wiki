@@ -25,3 +25,9 @@
 * [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
 * [`PlayerInteractController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractController)
 * [`PlayerInfoController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInfoController)
+***
+### Resource
+* 建议目录 `scripts/resource/`
+#### 类
+* [`ResourceController`](https://github.com/HoldColor/HoldColor/wiki/ResourceController)
+* [`ResourceUI`](https://github.com/HoldColor/HoldColor/wiki/ResourceUI)
