@@ -5,3 +5,4 @@
   * 资源控制类对象
 * **private** `text`
   * UI组件对象
+## Methods
