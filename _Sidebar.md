@@ -13,5 +13,5 @@
 * [`PlayerController`](https://github.com/HoldColor/HoldColor/wiki/PlayerController)
 * [`PlayerMoveController`](https://github.com/HoldColor/HoldColor/wiki/PlayerMoveController)
 * [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
-* [`PlayerInteractAreaController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractController)
+* [`PlayerInteractAreaController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractAreaController)
 * [`PlayerInfoController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInfoController)
