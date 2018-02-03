@@ -10,3 +10,4 @@
   * 单例
 * `instance`
   * 单例入口
+## Methods
