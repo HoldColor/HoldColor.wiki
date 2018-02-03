@@ -4,23 +4,25 @@
 ## GameConfig
 该类为游戏基本参数类
 ### Properties
-* `ScreenHeight`
+* `_ScreenHeight`
    * 屏幕高度
-* `ScreenWidth`
+* `_ScreenWidth`
    * 屏幕宽度
-* `FullScreen`
+* `_FullScreen`
    * 是否全屏
 ***
 
 ## CameraConfig
 该类为游戏摄像机基本参数类
 ### Properties
-* `MoveSpeed`
+* `_MoveSpeed`
   * 默认移动速度
 
 ***
 ## PlayerConfig
 该类为游戏元素： **指挥** 基本参数类
 ### Properties
-* `MoveSpeed`
+* `_MoveSpeed`
   * 默认移动速度
+* `_InteractRadius`
+  * **互动范围**的默认半径
