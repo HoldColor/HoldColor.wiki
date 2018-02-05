@@ -18,3 +18,9 @@
 ### Resource
 * [`ResourceController`](https://github.com/HoldColor/HoldColor/wiki/ResourceController)
 * [`ResourceUI`](https://github.com/HoldColor/HoldColor/wiki/ResourceUI)
+### Hinge
+* [`HingeController`](https://github.com/HoldColor/HoldColor/wiki/HingeController)
+* [`HingeInfoController`](https://github.com/HoldColor/HoldColor/wiki/HingeInfoController)
+* [`HingeProducingResource`](https://github.com/HoldColor/HoldColor/wiki/HingeProducingResource)
+### UI
+* [`StateBar`](https://github.com/HoldColor/HoldColor/wiki/StateBar)
