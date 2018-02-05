@@ -1,0 +1,8 @@
+# HingeController
+该类为 **枢纽** 的集合类，暴露 **游戏元素：枢纽** 的各类控制元素。
+## Properties
+* `ResourceUI`
+  * 生产资源UI提示控制类。
+* `GameBody`
+  * 游戏本体元素。
+## Methods
