@@ -1,23 +1,23 @@
 # StateBar
 该类为各类游戏元素的状态条控制基类， 应挂在至`[prefab]StateBar`
 ## Properties
-* **private** HealthBar
+* **private** `HealthBar`
   * 血条UI对象
-* **private** EnergyBar
+* **private** `EnergyBar`
   * 能量条UI对象
-* **private** HealthInfo
+* **private** `HealthInfo`
   * 血量UI提示对象
-* **private** EnergyInfo
+* **private** `EnergyInfo`
   * 能量值UI提示对象
-* **private** _CurrentHealth
+* **private** `_CurrentHealth`
   * 当前血量
-* **private** _CurrentEnergy
+* **private** `_CurrentEnergy`
   * 当前能量值
-* **private** _TotalHealth
+* **private** `_TotalHealth`
   * 总血量
-* **private** _TotalEnergy
+* **private** `_TotalEnergy`
   * 总能量值
-* CurrentHealth, CurrentEnergy, TotalHealth, TotalEnergy
+* `CurrentHealth`, `CurrentEnergy`, `TotalHealth`, `TotalEnergy`
   * 各类属性接口
 ## Methods
 * `RefreshHealthInfo()`
