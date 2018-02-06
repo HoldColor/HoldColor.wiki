@@ -5,4 +5,8 @@
   * 生产资源UI提示控制类对象。
 * `GameBody`
   * 游戏本体元素。
+* **private** `_camp`
+  * 阵营
+* `Camp`
+  * `_camp`属性接口
 ## Methods
