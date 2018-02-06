@@ -11,7 +11,18 @@
 * `_FullScreen`
    * 是否全屏
 ***
-
+## CampDefine
+该类为阵营定义类
+### Properties
+* `Orange`
+  * 橙色阵营
+* `Blue`
+  * 蓝色阵营
+* `Green`
+  * 绿色阵营
+* `Purple`
+  * 紫色阵营
+***
 ## CameraConfig
 该类为游戏摄像机基本参数类
 ### Properties
