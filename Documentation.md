@@ -10,6 +10,13 @@
 
 ***
 
+### PrefabClass
+* 建议目录 `Scripts/PrefabClass/`
+#### 类
+* [`InteractController`](https://github.com/HoldColor/HoldColor/wiki/InteractController)
+
+***
+
 ### Camera
 * 建议目录 `Scripts/Camera/`
 #### 类
@@ -23,8 +30,7 @@
 * [`PlayerController`](https://github.com/HoldColor/HoldColor/wiki/PlayerController)
 * [`PlayerMoveController`](https://github.com/HoldColor/HoldColor/wiki/PlayerMoveController)
 * [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
-* [`PlayerInteractController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractController)
-* [`PlayerInfoController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInfoController)
+
 ***
 ### Resource
 * 建议目录 `Scripts/Resource/`
@@ -38,10 +44,15 @@
 * 建议目录 `Scripts/Hinge/`
 #### 类
 * [`HingeController`](https://github.com/HoldColor/HoldColor/wiki/HingeController)
-* [`HingeInfoController`](https://github.com/HoldColor/HoldColor/wiki/HingeInfoController)
 * [`HingeProducingResourceController`](https://github.com/HoldColor/HoldColor/wiki/HingeProducingResourceController)
 
 ***
+
+### Reserve
+* 建议目录 `Scripts/Reserve/`
+#### 类
+* [`ReserveController`](https://github.com/HoldColor/HoldColor/wiki/ReserveController)
+* [`ReserveInteractAction`](https://github.com/HoldColor/HoldColor/wiki/ReserveInteractAction)
 
 ### UI
 * 建议目录 `Scripts/UI/`
