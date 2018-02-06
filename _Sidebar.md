@@ -7,20 +7,22 @@
 [Documentation & API](https://github.com/HoldColor/HoldColor/wiki/Documentation)
 ### Config
 * [`Config`](https://github.com/HoldColor/HoldColor/wiki/Config)
+### PrefabClass
+* [`InteractController`](https://github.com/HoldColor/HoldColor/wiki/InteractController)
 ### Camera
 * [CameraMove](https://github.com/HoldColor/HoldColor/wiki/CameraMove)
 ### Player
 * [`PlayerController`](https://github.com/HoldColor/HoldColor/wiki/PlayerController)
 * [`PlayerMoveController`](https://github.com/HoldColor/HoldColor/wiki/PlayerMoveController)
 * [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
-* [`PlayerInteractController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractController)
-* [`PlayerInfoController`](https://github.com/HoldColor/HoldColor/wiki/PlayerInfoController)
 ### Resource
 * [`ResourceController`](https://github.com/HoldColor/HoldColor/wiki/ResourceController)
 * [`ResourceUI`](https://github.com/HoldColor/HoldColor/wiki/ResourceUI)
 ### Hinge
 * [`HingeController`](https://github.com/HoldColor/HoldColor/wiki/HingeController)
-* [`HingeInfoController`](https://github.com/HoldColor/HoldColor/wiki/HingeInfoController)
 * [`HingeProducingResourceController`](https://github.com/HoldColor/HoldColor/wiki/HingeProducingResourceController)
+### Reserve
+* [`ReserveController`](https://github.com/HoldColor/HoldColor/wiki/ReserveController)
+* [`ReserveInteractAction`](https://github.com/HoldColor/HoldColor/wiki/ReserveInteractAction)
 ### UI
 * [`StateBar`](https://github.com/HoldColor/HoldColor/wiki/StateBar)
