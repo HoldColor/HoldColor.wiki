@@ -14,7 +14,8 @@
 * 建议目录 `Scripts/PrefabClass/`
 #### 类
 * [`InteractController`](https://github.com/HoldColor/HoldColor/wiki/InteractController)
-
+* [`ColliderController`](https://github.com/HoldColor/HoldColor/wiki/ColliderController)
+* [`OtherReserveController`](https://github.com/HoldColor/HoldColor/wiki/OtherReserveController)
 ***
 
 ### Camera
@@ -30,6 +31,7 @@
 * [`PlayerController`](https://github.com/HoldColor/HoldColor/wiki/PlayerController)
 * [`PlayerMoveController`](https://github.com/HoldColor/HoldColor/wiki/PlayerMoveController)
 * [`PlayerPathController`](https://github.com/HoldColor/HoldColor/wiki/PlayerPathController)
+* [`PlayerInteractAction`](https://github.com/HoldColor/HoldColor/wiki/PlayerInteractAction)
 
 ***
 ### Resource
@@ -45,7 +47,8 @@
 #### 类
 * [`HingeController`](https://github.com/HoldColor/HoldColor/wiki/HingeController)
 * [`HingeProducingResourceController`](https://github.com/HoldColor/HoldColor/wiki/HingeProducingResourceController)
-
+* [`HingePickController`](https://github.com/HoldColor/HoldColor/wiki/HingePickController)
+* [`HingeInteractAction`](https://github.com/HoldColor/HoldColor/wiki/HingeInteractAction)
 ***
 
 ### Reserve
@@ -53,6 +56,23 @@
 #### 类
 * [`ReserveController`](https://github.com/HoldColor/HoldColor/wiki/ReserveController)
 * [`ReserveInteractAction`](https://github.com/HoldColor/HoldColor/wiki/ReserveInteractAction)
+* [`ReservePickController`](https://github.com/HoldColor/HoldColor/wiki/ReservePickController)
+
+***
+### Turret
+* 建议目录 `Scripts/Turret/`
+#### 类
+* [`TurretController`](https://github.com/HoldColor/HoldColor/wiki/TurretController)
+* [`TurretInteractAction`](https://github.com/HoldColor/HoldColor/wiki/TurretInteractAction)
+***
+
+### Bullet
+* 建议目录 `Scripts/Bullet/`
+#### 类
+* [`BulletController`](https://github.com/HoldColor/HoldColor/wiki/BulletController)
+
+***
+
 
 ### UI
 * 建议目录 `Scripts/UI/`
