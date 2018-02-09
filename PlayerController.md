@@ -12,7 +12,7 @@
   * **指挥** 的信息面板对象
 * **private** `_health`
   * **player** 的生命值
-* ** private** `_energy`
+* **private** `_energy`
   * **player** 的能量值
 * **private** `_camp`
   * 阵营
