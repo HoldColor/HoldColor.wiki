@@ -9,7 +9,7 @@
   * **Reserve** 的 **互动范围** 对象
 * **private** `_health`
   * **Reserve** 的生命值
-* ** private** `_energy`
+* **private** `_energy`
   * **Reserve** 的能量值
 * `Interact`
   * 互动控制对象
