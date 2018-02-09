@@ -31,9 +31,67 @@
 
 ***
 ## PlayerConfig
-该类为游戏元素： **指挥** 基本参数类
-### Properties
+该类为Player的默认参数类
 * `_MoveSpeed`
-  * 默认移动速度
-* `_InteractRadius`
-  * **互动范围**的默认半径
+  * 移动速度
+* `_FiringRate`
+  * 攻速
+* `_Damage`
+  * 伤害
+* `_BulletSpeed`
+  * 子弹速度
+* `_InteractAreaRadius`
+  * 互动半径
+* `_TotalHealth`
+  * 生命值
+* `_TotalEnergy`
+  * 能量值
+
+***
+
+## HingeConfig
+该类为Hinge的默认参数类
+* `_AddResourceByCycle`
+  * 每周期生产资源量
+* `_AddResourceCycle`
+  * 生产周期
+* `_AddHealthBySecond`
+  * 每秒回复生命值
+* `_InteractAreaRadius`
+  * 互动半径
+* `_TotalHealth`
+  * 生命值
+* `_TotalEnergy`
+  * 能量值
+
+***
+
+## ReserveConfig
+该类为Reserve的默认参数类
+* `_AddEnergyByCycle`
+  * 每周期补给量
+* `_AddEnergyCycle`
+  * 补给周期
+* `_InteractAreaRadius`
+  * 互动半径
+* `_TotalHealth`
+  * 生命值
+* `_TotalEnergy`
+  * 能量值
+
+***
+
+TurretConfig
+该类为Turret的默认参数类
+* `_FiringRate`
+  * 攻击速度
+* `_Damage`
+  * 伤害
+* `_BulletSpeed`
+  * 子弹速度
+* `_TotalHealth`
+  * 生命值
+* `_TotalEnergy`
+  * 能量值
+* `_InteractAreaRadius`
+  * 攻击半径
