@@ -22,5 +22,5 @@
 * `Camp`
   * `_camp`接口
 ## Methods
-* **private** void BulletMove(GameObject target)
+* **private** `void BulletMove(GameObject target)`
   * 子弹飞行控制函数
