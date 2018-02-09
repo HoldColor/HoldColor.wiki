@@ -3,6 +3,8 @@
 ## Properties
 * `linerenderer`
   * 线渲染器对象
+* `LineColor`
+  * 渲染颜色
 ## Methods
 * `draw(Vector3[] path)`
   * 绘制路径，参数：起始点向量数组。
